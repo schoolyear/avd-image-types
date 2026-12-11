@@ -10,6 +10,6 @@
   "author": "Schoolyear",
   "repository": "https://github.com/schoolyear/avd-image-types",
   "devDependencies": {
-    "json-schema-to-typescript": "^13.0.2"
+    "json-schema-to-typescript": "^16.0.0"
   }
 }
